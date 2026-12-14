@@ -11,21 +11,9 @@ import { BadgeCheck, Clock, Shield, Truck, Sparkles, Droplets, Home as HomeIcon,
 import Reveal from "@/components/interactive/Reveal";
 import HowItWorks from "@/components/interactive/HowItWorks";
 import PriceCalculator from "@/components/interactive/PriceCalculator";
-import PriceCount from "@/components/interactive/PriceCount";
 
-const heroTitleWords = [
-  "Spălătorie",
-  "covoare",
-  "Brașov",
-  "–",
-  "spălare",
-  "profesională",
-  "cu",
-  "ridicare",
-  "și",
-  "livrare",
-  "gratuită",
-];
+const heroTitleWords =
+  "Spălătorie covoare Brașov – 13 lei/mp, ridicare și livrare gratuite".split(" ");
 
 export const metadata = genMeta({
   title: "Spălătorie Covoare Brașov | 13 lei/mp, Ridicare Gratuită | ANIVA",
@@ -578,7 +566,7 @@ export default function Home() {
             </h1>
 
             <p className="section-subtitle hero-subtitle hero-rise">
-              Spălăm covoare în Brașov la <PriceCount /> lei/mp. Ridicarea și livrarea sunt gratuite, iar covorul este gata în 3 zile lucrătoare.
+              Venim să ridicăm covoarele de la tine și le aducem înapoi curate. Comanda minimă în Brașov este de 6 mp (78 lei).
             </p>
 
             <p className="hero-rise hero-rise-late mt-4 text-sm md:text-base text-muted leading-relaxed max-w-xl">
